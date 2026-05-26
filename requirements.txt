@@ -1,0 +1,7 @@
+# requirements.txt
+# Instale com: pip install -r requirements.txt
+
+streamlit>=1.35.0          # Framework do dashboard
+requests>=2.31.0           # Chamadas HTTP (CoinGecko, AwesomeAPI, gold-api)
+yfinance>=0.2.40           # Yahoo Finance — histórico e preços de índices/forex/ouro
+streamlit-sortables>=0.3.0 # Drag-and-drop para personalização de widgets
